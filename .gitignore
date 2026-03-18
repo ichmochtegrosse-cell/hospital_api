@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+media/
+
+# Environnement
+.env
+
+# Tests
+.coverage
+htmlcov/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Migrations (optionnel - on les garde)
+# */migrations/
+
+# Logs
+logs/*.log
